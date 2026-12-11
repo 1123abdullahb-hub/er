@@ -1,0 +1,34 @@
+erDiagram
+  COMMUNITIES ||--|{ COMMUNITY_SPACES : contains
+  COMMUNITIES ||--|{ COMMUNITY_MEMBERS : has
+  COMMUNITIES ||--|{ COMMUNITY_GROUP_LINKS : has
+  SUB_GROUPS ||--|{ COMMUNITY_GROUP_LINKS : linked_as
+  SUB_GROUPS ||--|{ COMMUNITY_EVENTS : hosts
+  COMMUNITY_EVENTS ||--|{ EVENT_RSVPS : receives
+  COMMUNITIES ||--|{ COMMUNITY_REPORTS_OUTBOX : queues
+
+  COMMUNITIES {
+    uuid community_id PK
+    varchar name
+    varchar state
+  }
+  COMMUNITY_SPACES {
+    uuid space_id PK
+    uuid community_id FK
+    varchar type
+  }
+  COMMUNITY_MEMBERS {
+    uuid community_id PK_FK
+    uuid user_id PK
+    varchar role
+  }
+  SUB_GROUPS {
+    uuid group_id PK
+    uuid community_id FK
+    uuid owner_user_id
+  }
+  COMMUNITY_EVENTS {
+    uuid event_id PK
+    uuid group_id FK
+    varchar title
+  }

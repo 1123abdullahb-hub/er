@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a5e54">
+    <title>WhatsApp Communities</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <header class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3Zm0 2a7 7 0 0 1 4.9 12l-.5.5-.6-.3c-2.1 1.1-4.7.9-6.6-.5l-.7-.6-.9.2-.5.1.3-.8-.5-.8A7 7 0 0 1 12 5Zm-3 3.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.5 2.3.6 1.7 2.1 3.2 3.8 4.1 1.4.7 2.8 1.1 3.7.3.5-.5.7-1.1.5-1.4l-1.4-.7c-.2-.1-.5-.1-.7.1l-.7.8c-.1.1-.3.1-.5.1-1.6-.7-2.9-1.9-3.5-3.4-.1-.2 0-.3.1-.4l.6-.7c.2-.2.2-.5.1-.7l-.7-1.4c-.1-.2-.3-.3-.5-.3Z"/></svg>
+          </div>
+          <div>
+            <strong>WhatsApp</strong>
+            <span>Communities</span>
+          </div>
+        </header>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="communities">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3 1.3 3 3 3Zm-8 0c1.7 0 3-1.3 3-3S9.7 5 8 5 5 6.3 5 8s1.3 3 3 3Zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13Zm8 0c-.3 0-.7 0-1.1.1 1.3.9 2.1 2 2.1 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5Z"/></svg>
+            <span>Communities</span>
+          </button>
+          <button class="nav-item" data-view="chats">
+            <svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z"/></svg>
+            <span>Chats</span>
+          </button>
+          <button class="nav-item" data-view="calls">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1v3.5c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1l-2.2 2.2Z"/></svg>
+            <span>Calls</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="icon-button" aria-label="Settings">
+            <svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 .1-1l2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1L15 4h-4l-.4 2.9a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L6.5 12a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1l.4 2.9h4l.4-2.9a7 7 0 0 0 1.7-1l2.5 1 2-3.5-2.1-1.6a7.5 7.5 0 0 0 .1-1ZM13 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z"/></svg>
+          </button>
+          <div class="avatar" aria-label="User profile">AK</div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <section class="community-list" aria-label="Community list">
+          <header class="list-header">
+            <div>
+              <span class="eyebrow">Your communities</span>
+              <h1>Communities</h1>
+            </div>
+            <button id="open-create" class="add-button" aria-label="Create community">+</button>
+          </header>
+
+          <label class="search-box">
+            <svg viewBox="0 0 24 24"><path d="M10.5 18a7.5 7.5 0 1 1 5.3-2.2l4.7 4.7-1.4 1.4-4.7-4.7A7.5 7.5 0 0 1 10.5 18Zm0-2a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Z"/></svg>
+            <input id="community-search" type="search" placeholder="Search communities">
+          </label>
+
+          <div id="community-list" class="community-items">
+            <button class="community-card active" data-community="jasper">
+              <img class="community-avatar photo" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=160&q=80" alt="Jasper's Market">
+              <span class="community-copy">
+                <strong>Jasper’s Market</strong>
+                <small>General Chat: Today, 10:42 AM</small>
+              </span>
+              <span class="unread">3</span>
+            </button>
+            <button class="community-card" data-community="design">
+              <img class="community-avatar photo" src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=160&q=80" alt="Design Society">
+              <span class="community-copy">
+                <strong>Design Society</strong>
+                <small>Announcements: New meetup</small>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section class="chat-panel" aria-label="Community workspace">
+          <header class="chat-header">
+            <button class="community-avatar teal" id="header-avatar">JM</button>
+            <div class="chat-title">
+              <strong>Jasper’s Market</strong>
+              <span>Community · 1,284 members</span>
+            </div>
+            <div class="header-actions">
+              <button class="icon-button" aria-label="Search">
+                <svg viewBox="0 0 24 24"><path d="M10.5 18a7.5 7.5 0 1 1 5.3-2.2l4.7 4.7-1.4 1.4-4.7-4.7A7.5 7.5 0 0 1 10.5 18Zm0-2a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Z"/></svg>
+              </button>
+              <button class="icon-button" aria-label="Community information">
+                <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg>
+              </button>
+            </div>
+          </header>
+
+          <div class="tabs" role="tablist">
+            <button class="tab active" role="tab" data-tab="announcements">Announcements</button>
+            <button class="tab" role="tab" data-tab="groups">Groups <span>6</span></button>
+            <button class="tab" role="tab" data-tab="events">Events</button>
+          </div>
+
+          <div class="chat-content" id="tab-content">
+            <article class="message announcement">
+              <div class="message-meta">
+                <span class="sender-avatar">JM</span>
+                <div><strong>Jasper’s Market</strong><small>Community Admin · 10:42 AM</small></div>
+              </div>
+              <h2>Fresh delivery arriving this Friday!</h2>
+              <p>We’re bringing in local seasonal produce. Visit the Market Updates group to reserve your basket.</p>
+              <div class="message-actions">
+                <button><span>👍</span> 24</button>
+                <button><span>❤️</span> 18</button>
+                <button>Reply</button>
+              </div>
+            </article>
+
+            <article class="message">
+              <div class="message-meta">
+                <span class="sender-avatar gold">AT</span>
+                <div><strong>Amina Tariq</strong><small>10:48 AM</small></div>
+              </div>
+              <p>Is the weekend basket available for curbside pickup?</p>
+              <div class="message-actions"><button>Reply</button></div>
+            </article>
+
+            <article class="message">
+              <div class="message-meta">
+                <span class="sender-avatar green">KM</span>
+                <div><strong>Kamal Mirza</strong><small>11:03 AM</small></div>
+              </div>
+              <p>Yes, both pickup and delivery slots are open now.</p>
+            </article>
+          </div>
+
+          <form class="composer" id="composer">
+            <button type="button" class="attach-button" aria-label="Attach">+</button>
+            <input id="message-input" aria-label="Message" placeholder="Message community">
+            <button type="submit" class="send-button" aria-label="Send">
+              <svg viewBox="0 0 24 24"><path d="m2 21 21-9L2 3v7l15 2-15 2v7Z"/></svg>
+            </button>
+          </form>
+        </section>
+
+        <aside class="details-panel" aria-label="Community details">
+          <header class="details-header">
+            <strong>Community info</strong>
+            <button class="icon-button" aria-label="Close">×</button>
+          </header>
+          <div class="community-profile">
+            <div class="profile-avatar">JM</div>
+            <h2>Jasper’s Market</h2>
+            <p>A friendly place for customers, growers, and local teams.</p>
+          </div>
+          <div class="detail-section">
+            <span class="section-title">Overview</span>
+            <div class="detail-row"><span>Members</span><strong>1,284</strong></div>
+            <div class="detail-row"><span>Linked groups</span><strong>6 / 100</strong></div>
+            <div class="detail-row"><span>Community admins</span><strong>4 / 20</strong></div>
+          </div>
+          <div class="detail-section">
+            <span class="section-title">Privacy</span>
+            <div class="privacy-row">
+              <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4Zm0 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm0 10c-2.2 0-4.1-1.1-5-2.7.9-1.6 2.8-2.7 5-2.7s4.1 1.1 5 2.7c-.9 1.6-2.8 2.7-5 2.7Z"/></svg>
+              <div><strong>Phone numbers masked</strong><small>Visible to contacts and admins</small></div>
+            </div>
+          </div>
+          <div class="detail-section">
+            <button id="open-contacts" class="secondary-button" type="button">Manage contacts</button>
+            <button id="send-wa-message" class="secondary-button" type="button">Send WhatsApp message</button>
+            <small id="api-status" class="api-status">Checking WhatsApp API...</small>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <dialog id="create-dialog">
+      <form id="create-form" method="dialog">
+        <header>
+          <div><span class="eyebrow">New community</span><h2>Create community</h2></div>
+          <button type="button" id="close-create" class="icon-button" aria-label="Close">×</button>
+        </header>
+        <label>Community name
+          <input name="name" value="Jasper’s Book Club" maxlength="100" required>
+        </label>
+        <label>Description
+          <textarea name="description" maxlength="2048" rows="3">A community for readers and local authors.</textarea>
+        </label>
+        <div class="dialog-footer">
+          <span id="create-status">Consumer account required</span>
+          <button type="submit" class="primary-button">Create community</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="login-dialog">
+      <form id="login-form" method="dialog">
+        <header><div><span class="eyebrow">Local profile</span><h2>Sign in</h2></div><button type="button" id="close-login" class="icon-button" aria-label="Close">×</button></header>
+        <label>Display name<input name="displayName" value="Akhter Khan" maxlength="100" required></label>
+        <label>Phone number<input name="phone" type="tel" value="+923001234567" placeholder="+923001234567" required></label>
+        <div class="dialog-footer"><span id="login-status">Stored only on this device</span><button type="submit" class="primary-button">Sign in</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="contacts-dialog">
+      <form id="contacts-form" method="dialog">
+        <header><div><span class="eyebrow">Address book</span><h2>Import contacts</h2></div><button type="button" id="close-contacts" class="icon-button" aria-label="Close">×</button></header>
+        <button type="button" id="pick-contacts" class="secondary-button">Choose from phone</button>
+        <label>Manual contacts<textarea name="contacts" rows="5" placeholder="Amina Tariq, +923001111111&#10;Kamal Mirza, +923002222222"></textarea></label>
+        <div class="dialog-footer"><span id="contacts-status">0 contacts imported</span><button type="submit" class="primary-button">Save contacts</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="call-dialog">
+      <div class="call-screen">
+        <header><div><span class="eyebrow">WebRTC call</span><h2 id="call-title">Community call</h2></div><button type="button" id="close-call" class="icon-button" aria-label="Close">×</button></header>
+        <video id="local-video" autoplay muted playsinline></video>
+        <div class="call-controls">
+          <button type="button" id="toggle-mic" class="call-control">Mic</button>
+          <button type="button" id="toggle-camera" class="call-control">Camera</button>
+          <button type="button" id="end-call" class="call-control end">End</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="send-dialog">
+      <form id="send-form" method="dialog">
+        <header>
+          <div><span class="eyebrow">WhatsApp Cloud API</span><h2>Send message</h2></div>
+          <button type="button" id="close-send" class="icon-button" aria-label="Close">×</button>
+        </header>
+        <label>Recipient phone number
+          <input name="recipient" type="tel" placeholder="+923001234567" required>
+        </label>
+        <label>Message
+          <textarea name="message" rows="4" placeholder="Type the WhatsApp message" required></textarea>
+        </label>
+        <div class="dialog-footer">
+          <span id="send-status">Live API credentials required</span>
+          <button type="submit" class="primary-button">Send</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

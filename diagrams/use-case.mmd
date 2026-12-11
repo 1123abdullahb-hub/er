@@ -1,0 +1,18 @@
+flowchart LR
+  Owner["ACT-02 Account Owner"]
+  Member["ACT-06 Member"]
+  Admin["ACT-07 Community Admin"]
+  Platform["ACT-11 Platform Services"]
+
+  Owner --> UC18A["UC-18A Create Community"]
+  Admin --> UC18B["UC-18B Link Existing Group"]
+  Member --> UC18C["UC-18C Schedule/Manage Event"]
+  Admin --> UC18C
+  Member --> UC18D["UC-18D Exit / Report"]
+  Admin --> UC18D
+  Owner --> UC18E["UC-18D Two-Step Deactivation"]
+
+  UC18A --> Platform
+  UC18B --> Platform
+  UC18C --> Platform
+  UC18D --> Platform

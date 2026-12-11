@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-community",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "node dist/index.js --demo",
+    "test": "npm run build && node --test dist/*.test.js",
+    "docs:pdf": "python3 scripts/build_pdf.py"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
